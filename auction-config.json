@@ -1,0 +1,23 @@
+{
+  "factory": {
+    "address": "0x0000ccaDF55C911a2FbC0BB9d2942Aa77c6FAa1D"
+  },
+  "token": {
+    "name": "ALEXTEST3",
+    "symbol": "ALEX3",
+    "totalSupply": "1000000000000000000000"
+  },
+  "auction": {
+    "auctionPercentage": 10,
+    "durationBlocks": 10,
+    "bidCollectionBlocks": 0,
+    "startBlockOffset": 2,
+    "claimBlockBuffer": 0,
+    "floorPriceWei": "10000000000000",
+    "tickSpacingWei": "100000000000",
+    "requiredCurrencyRaisedWei": "0",
+    "tokensRecipient": "0x0000000000000000000000000000000000000000",
+    "currency": "0x0000000000000000000000000000000000000000",
+    "validationHook": "0x0000000000000000000000000000000000000000"
+  }
+}

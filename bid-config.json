@@ -1,0 +1,64 @@
+{
+  "auction": {
+    "address": "0xdF44Ff9F28599102b39f052Ad80E9830A75f7a34",
+    "note": "Replace with your deployed auction address"
+  },
+  "bid": {
+    "note": "Use EITHER single bid format (amountWei + tickMultiple) OR multiple bids format (amountsWei + tickMultiples)",
+    "singleBidFormat": {
+      "amountWei": "20000000000000000",
+      "amountEth": "0.02",
+      "amountNote": "Amount to bid. Uses amountWei (in wei). amountEth is for reference only.",
+      "tickMultiple": 6,
+      "tickMultipleNote": "Max price as a multiple of tick spacing. For this auction: 2 = floor price (1 finney), 3 = 1.5 finney, 4 = 2 finney, etc."
+    },
+    "multipleBidsFormat": {
+      "amountsWei": ["20000000000000000", "20000000000000000", "30000000000000000"],
+      "amountsEth": ["0.02", "0.02", "0.03", "0.04", "0.02", "0.04", "0.02"],
+      "amountsNote": "Array of amounts to bid (in wei). Arrays must have same length. amountsEth is for reference only.",
+      "tickMultiples": [2, 2, 3, 4, 5, 15, 20],
+      "tickMultiplesNote": "Array of tick multiples corresponding to each bid amount"
+    },
+    "activeConfig": "single",
+    "activeConfigNote": "Set to 'single' or 'multiple' and copy the relevant fields below",
+    "amountsWei": ["10000000000000000", "20000000000000000", "10000000000000000"],
+    "tickMultiples": [2, 4, 10]
+  },
+  "examples": {
+    "floorPriceBid": {
+      "amountWei": "100000000000000000",
+      "amountEth": "0.1",
+      "tickMultiple": 2,
+      "description": "Bid 0.1 ETH at floor price (2x tick spacing = 1 finney per token)"
+    },
+    "mediumBid": {
+      "amountWei": "1000000000000000000",
+      "amountEth": "1.0",
+      "tickMultiple": 3,
+      "description": "Bid 1 ETH at 3x tick spacing (1.5 finney per token)"
+    },
+    "highBid": {
+      "amountWei": "5000000000000000000",
+      "amountEth": "5.0",
+      "tickMultiple": 4,
+      "description": "Bid 5 ETH at 4x tick spacing (2 finney per token)"
+    }
+  },
+  "notes": [
+    "SINGLE BID: Use amountWei and tickMultiple fields at bid level",
+    "MULTIPLE BIDS: Use amountsWei and tickMultiples arrays at bid level",
+    "Example for multiple bids:",
+    "  \"bid\": {",
+    "    \"amountsWei\": [\"20000000000000000\", \"20000000000000000\", \"30000000000000000\"],",
+    "    \"tickMultiples\": [2, 3, 4]",
+    "  }",
+    "This will submit 3 bids: 0.02 ETH at tick 2, 0.02 ETH at tick 3, and 0.03 ETH at tick 4",
+    "Arrays must have the same length",
+    "The amountEth/amountsEth fields are for reference only and are not used by the script",
+    "To calculate wei: 1 ETH = 1000000000000000000 wei (1e18)",
+    "tickMultiple specifies the price as a multiple of tick spacing",
+    "For this auction: tick spacing = 0.5 finney, so tickMultiple=4 means 4 × 0.5 = 2 finney per token",
+    "Valid tick multiples: 1, 2, 3, 4, 5, ... (any positive integer)",
+    "Set auction.address to your deployed auction contract address"
+  ]
+}
