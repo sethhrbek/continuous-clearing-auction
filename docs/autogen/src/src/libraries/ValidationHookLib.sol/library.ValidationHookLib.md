@@ -1,5 +1,8 @@
 # ValidationHookLib
-[Git Source](https://github.com/Uniswap/twap-auction/blob/93c0c780ed33d07191c07fe0752db1c29bbcb8f7/src/libraries/ValidationHookLib.sol)
+[Git Source](https://github.com/Uniswap/twap-auction/blob/c9923b6612650531d4151de2f459778059410469/src/libraries/ValidationHookLib.sol)
+
+**Title:**
+ValidationHookLib
 
 Library for handling calls to validation hooks and bubbling up the revert reason
 

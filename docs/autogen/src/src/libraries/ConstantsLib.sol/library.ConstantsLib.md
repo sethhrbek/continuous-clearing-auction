@@ -1,5 +1,8 @@
 # ConstantsLib
-[Git Source](https://github.com/Uniswap/twap-auction/blob/ab88be10ec09bebb9ce21e524c265366917b5a1f/src/libraries/ConstantsLib.sol)
+[Git Source](https://github.com/Uniswap/twap-auction/blob/c9923b6612650531d4151de2f459778059410469/src/libraries/ConstantsLib.sol)
+
+**Title:**
+ConstantsLib
 
 Library containing protocol constants
 

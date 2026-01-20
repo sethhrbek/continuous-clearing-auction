@@ -1,5 +1,8 @@
 # ITickStorage
-[Git Source](https://github.com/Uniswap/twap-auction/blob/ab88be10ec09bebb9ce21e524c265366917b5a1f/src/interfaces/ITickStorage.sol)
+[Git Source](https://github.com/Uniswap/twap-auction/blob/c9923b6612650531d4151de2f459778059410469/src/interfaces/ITickStorage.sol)
+
+**Title:**
+ITickStorage
 
 Interface for the TickStorage contract
 
@@ -143,6 +146,14 @@ Error thrown when the tick price is not increasing
 
 ```solidity
 error TickPriceNotIncreasing();
+```
+
+### TickNotInitialized
+Error thrown when the tick is not initialized
+
+
+```solidity
+error TickNotInitialized();
 ```
 
 ### TickPriceNotAtBoundary

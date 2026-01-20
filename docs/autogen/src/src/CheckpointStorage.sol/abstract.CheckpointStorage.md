@@ -1,8 +1,11 @@
 # CheckpointStorage
-[Git Source](https://github.com/Uniswap/twap-auction/blob/468d53629b7c1620881cec3814c348b60ec958e9/src/CheckpointStorage.sol)
+[Git Source](https://github.com/Uniswap/twap-auction/blob/c9923b6612650531d4151de2f459778059410469/src/CheckpointStorage.sol)
 
 **Inherits:**
-[ICheckpointStorage](/Users/eric.zhong/uniswap/twap-auction/docs/autogen/src/src/interfaces/ICheckpointStorage.sol/interface.ICheckpointStorage.md)
+[ICheckpointStorage](/src/interfaces/ICheckpointStorage.sol/interface.ICheckpointStorage.md)
+
+**Title:**
+CheckpointStorage
 
 Abstract contract for managing auction checkpoints and bid fill calculations
 
@@ -52,24 +55,6 @@ function latestCheckpoint() public view returns (Checkpoint memory);
 |Name|Type|Description|
 |----|----|-----------|
 |`<none>`|`Checkpoint`|The latest checkpoint|
-
-
-### clearingPrice
-
-Get the clearing price at the last checkpointed block
-
-Be aware that the latest checkpoint may not be up to date, it is recommended
-to always call `checkpoint()` before using getter functions
-
-
-```solidity
-function clearingPrice() external view returns (uint256);
-```
-**Returns**
-
-|Name|Type|Description|
-|----|----|-----------|
-|`<none>`|`uint256`|The current clearing price in Q96 form|
 
 
 ### _getCheckpoint

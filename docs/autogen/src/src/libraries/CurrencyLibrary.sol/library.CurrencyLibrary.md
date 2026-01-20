@@ -1,5 +1,8 @@
 # CurrencyLibrary
-[Git Source](https://github.com/Uniswap/twap-auction/blob/468d53629b7c1620881cec3814c348b60ec958e9/src/libraries/CurrencyLibrary.sol)
+[Git Source](https://github.com/Uniswap/twap-auction/blob/c9923b6612650531d4151de2f459778059410469/src/libraries/CurrencyLibrary.sol)
+
+**Title:**
+CurrencyLibrary
 
 This library allows for transferring and holding native tokens and ERC20 tokens
 

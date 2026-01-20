@@ -1,8 +1,11 @@
 # StepStorage
-[Git Source](https://github.com/Uniswap/twap-auction/blob/b4d0a06daced32c81e0487f3201e863948da89b2/src/StepStorage.sol)
+[Git Source](https://github.com/Uniswap/twap-auction/blob/c9923b6612650531d4151de2f459778059410469/src/StepStorage.sol)
 
 **Inherits:**
-[IStepStorage](/Users/eric.zhong/uniswap/twap-auction/docs/autogen/src/src/interfaces/IStepStorage.sol/interface.IStepStorage.md)
+[IStepStorage](/src/interfaces/IStepStorage.sol/interface.IStepStorage.md)
+
+**Title:**
+StepStorage
 
 Abstract contract to store and read information about the auction issuance schedule
 
@@ -100,36 +103,6 @@ Get the current active auction step
 ```solidity
 function step() external view returns (AuctionStep memory);
 ```
-
-### startBlock
-
-The block at which the auction starts
-
-
-```solidity
-function startBlock() external view returns (uint64);
-```
-**Returns**
-
-|Name|Type|Description|
-|----|----|-----------|
-|`<none>`|`uint64`|The starting block number|
-
-
-### endBlock
-
-The block at which the auction ends
-
-
-```solidity
-function endBlock() external view returns (uint64);
-```
-**Returns**
-
-|Name|Type|Description|
-|----|----|-----------|
-|`<none>`|`uint64`|The ending block number|
-
 
 ### pointer
 

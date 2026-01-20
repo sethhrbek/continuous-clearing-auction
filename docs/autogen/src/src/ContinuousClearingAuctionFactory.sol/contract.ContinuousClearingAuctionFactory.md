@@ -1,8 +1,11 @@
 # ContinuousClearingAuctionFactory
-[Git Source](https://github.com/Uniswap/twap-auction/blob/2d1f484976971780a7d5c3026e11b7b066ca6758/src/ContinuousClearingAuctionFactory.sol)
+[Git Source](https://github.com/Uniswap/twap-auction/blob/c9923b6612650531d4151de2f459778059410469/src/ContinuousClearingAuctionFactory.sol)
 
 **Inherits:**
-[IContinuousClearingAuctionFactory](/Users/eric.zhong/uniswap/twap-auction/docs/autogen/src/src/interfaces/IContinuousClearingAuctionFactory.sol/interface.IContinuousClearingAuctionFactory.md)
+[IContinuousClearingAuctionFactory](/src/interfaces/IContinuousClearingAuctionFactory.sol/interface.IContinuousClearingAuctionFactory.md)
+
+**Title:**
+ContinuousClearingAuctionFactory
 
 **Note:**
 security-contact: security@uniswap.org
