@@ -4,7 +4,6 @@ pragma solidity 0.8.26;
 import {Script} from "forge-std/Script.sol";
 import {console2} from "forge-std/console2.sol";
 import {IContinuousClearingAuction} from "../src/interfaces/IContinuousClearingAuction.sol";
-import {Currency} from "../src/libraries/CurrencyLibrary.sol";
 
 /**
  * @title SubmitBid
@@ -47,7 +46,7 @@ contract SubmitBid is Script {
     function _printAuctionInfo(IContinuousClearingAuction auction, uint256 floorPrice, uint256 tickSpacing) internal view {
         console2.log("Auction Info:");
         console2.log("  Token:", address(auction.token()));
-        console2.log("  Currency:", Currency.unwrap(auction.currency()));
+        console2.log("  Currency:", auction.currency());
         console2.log("  Start Block:", auction.startBlock());
         console2.log("  End Block:", auction.endBlock());
         console2.log("  Current Block:", block.number);

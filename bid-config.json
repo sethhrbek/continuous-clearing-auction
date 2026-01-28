@@ -1,6 +1,6 @@
 {
   "auction": {
-    "address": "0xdF44Ff9F28599102b39f052Ad80E9830A75f7a34",
+    "address": "0xAf30E214e42D5f36335353F06F21cC95568b1C70",
     "note": "Replace with your deployed auction address"
   },
   "bid": {
@@ -21,7 +21,7 @@
     },
     "activeConfig": "single",
     "activeConfigNote": "Set to 'single' or 'multiple' and copy the relevant fields below",
-    "amountsWei": ["10000000000000000", "20000000000000000", "10000000000000000"],
+    "amountsWei": ["1000000000000", "2000000000000", "1000000000000"],
     "tickMultiples": [2, 4, 10]
   },
   "examples": {
