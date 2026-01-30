@@ -3,21 +3,21 @@
     "address": "0xCCccCcCAE7503Cac057829BF2811De42E16e0bD5"
   },
   "token": {
-    "name": "Test-ValidationHook",
-    "symbol": "Validation",
-    "totalSupply": "100000000000000000000000"
+    "name": "Test-Base",
+    "symbol": "TEBA",
+    "totalSupply": "100000000000000000000"
   },
   "auction": {
     "auctionPercentage": 10,
-    "durationBlocks": 1500000,
+    "durationBlocks": 100,
     "bidCollectionBlocks": 0,
     "startBlockOffset": 2,
     "claimBlockBuffer": 0,
     "floorPriceWei": "10000",
     "tickSpacingWei": "100",
-    "requiredCurrencyRaisedWei": "0",
+    "requiredCurrencyRaisedWei": "10000000",
     "tokensRecipient": "0x0000000000000000000000000000000000000000",
-    "currency": "0x0000000000000000000000000000000000000000",
-    "validationHook": "0xd37C46Bc109aE4D44217F4248CC3df0E1cd73F0d"
+    "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "validationHook": "0x0000000000000000000000000000000000000000"
   }
 }
